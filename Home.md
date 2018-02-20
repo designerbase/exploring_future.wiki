@@ -14,4 +14,7 @@ This is the small concept for the Big Future, we are a group of young talented p
 	* Nodejs ( Backend )
 	* Mongodb ( Database )
 
+#Server
+    * AWS Auto scalable
+    * Nagios( Monitoring tool )
 
